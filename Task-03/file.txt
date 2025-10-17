@@ -1,0 +1,1 @@
+learn about form, input and type of text in iput field, similarly learn about html table , table heading row and to enter data in rows
